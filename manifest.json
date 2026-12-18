@@ -1,0 +1,9 @@
+{
+  "id": "monthly-graph-snapshot",
+  "name": "Monthly Graph Snapshot",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Saves a snapshot of your graph view to a fixed folder on the last day of every month, and catches up if that day was missed.",
+  "author": "Egbert Ludema",
+  "isDesktopOnly": true
+}
